@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:41:04.654917+00:00",
+  "updated": "2026-12-09T18:11:57.076317+00:00",
   "weights": {
     "weather": 0.25,
     "pois": 0.3,
@@ -15,81 +15,18 @@
       "lat": 52.52,
       "lng": 13.405,
       "metrics": {
-        "weather": 1.12,
+        "weather": 1.01,
         "pois": 2124,
         "transit": 633,
-        "air": 39
+        "air": 40
       },
       "normalized": {
-        "weather": 57.4,
+        "weather": 51.8,
         "pois": 100.0,
         "transit": 86.2,
-        "air": 100.0
+        "air": 12.5
       },
-      "score": 85.9
-    },
-    {
-      "id": "leipzig",
-      "name": "Leipzig",
-      "state": "Sachsen",
-      "population": 616000,
-      "lat": 51.3397,
-      "lng": 12.3731,
-      "metrics": {
-        "weather": 1.7,
-        "pois": 701,
-        "transit": 503,
-        "air": 41
-      },
-      "normalized": {
-        "weather": 87.2,
-        "pois": 20.5,
-        "transit": 59.5,
-        "air": 81.8
-      },
-      "score": 59.2
-    },
-    {
-      "id": "duesseldorf",
-      "name": "Düsseldorf",
-      "state": "Nordrhein-Westfalen",
-      "population": 631000,
-      "lat": 51.2277,
-      "lng": 6.7735,
-      "metrics": {
-        "weather": 0.49,
-        "pois": 1032,
-        "transit": 700,
-        "air": 45
-      },
-      "normalized": {
-        "weather": 25.1,
-        "pois": 39.0,
-        "transit": 100.0,
-        "air": 45.5
-      },
-      "score": 52.1
-    },
-    {
-      "id": "frankfurt",
-      "name": "Frankfurt am Main",
-      "state": "Hessen",
-      "population": 773000,
-      "lat": 50.1109,
-      "lng": 8.6821,
-      "metrics": {
-        "weather": 0.47,
-        "pois": 1498,
-        "transit": 615,
-        "air": 50
-      },
-      "normalized": {
-        "weather": 24.1,
-        "pois": 65.0,
-        "transit": 82.5,
-        "air": 0.0
-      },
-      "score": 46.1
+      "score": 67.0
     },
     {
       "id": "stuttgart",
@@ -102,36 +39,78 @@
         "weather": 1.95,
         "pois": 730,
         "transit": 388,
-        "air": null
+        "air": 25
       },
       "normalized": {
         "weather": 100.0,
         "pois": 22.1,
-        "transit": 35.9,
-        "air": 0
+        "transit": 35.5,
+        "air": 75.0
       },
-      "score": 40.6
+      "score": 55.5
     },
     {
-      "id": "hamburg",
-      "name": "Hamburg",
-      "state": "Hamburg",
-      "population": 1902000,
-      "lat": 53.5511,
-      "lng": 9.9937,
+      "id": "duesseldorf",
+      "name": "Düsseldorf",
+      "state": "Nordrhein-Westfalen",
+      "population": 631000,
+      "lat": 51.2277,
+      "lng": 6.7735,
       "metrics": {
-        "weather": 0.77,
-        "pois": 1491,
-        "transit": 409,
+        "weather": 0.47,
+        "pois": 1032,
+        "transit": 700,
+        "air": 37
+      },
+      "normalized": {
+        "weather": 24.1,
+        "pois": 39.0,
+        "transit": 100.0,
+        "air": 25.0
+      },
+      "score": 47.7
+    },
+    {
+      "id": "frankfurt",
+      "name": "Frankfurt am Main",
+      "state": "Hessen",
+      "population": 773000,
+      "lat": 50.1109,
+      "lng": 8.6821,
+      "metrics": {
+        "weather": 0.47,
+        "pois": 1498,
+        "transit": 615,
         "air": null
       },
       "normalized": {
-        "weather": 39.5,
-        "pois": 64.6,
-        "transit": 40.2,
+        "weather": 24.1,
+        "pois": 65.0,
+        "transit": 82.4,
         "air": 0
       },
-      "score": 39.3
+      "score": 46.1
+    },
+    {
+      "id": "leipzig",
+      "name": "Leipzig",
+      "state": "Sachsen",
+      "population": 616000,
+      "lat": 51.3397,
+      "lng": 12.3731,
+      "metrics": {
+        "weather": 1.7,
+        "pois": 701,
+        "transit": 503,
+        "air": null
+      },
+      "normalized": {
+        "weather": 87.2,
+        "pois": 20.5,
+        "transit": 59.3,
+        "air": 0
+      },
+      "score": 42.8
     },
     {
       "id": "muenchen",
@@ -143,16 +122,16 @@
       "metrics": {
         "weather": 0.0,
         "pois": 1893,
-        "transit": 213,
-        "air": 45
+        "transit": 216,
+        "air": 24
       },
       "normalized": {
         "weather": 0.0,
         "pois": 87.1,
         "transit": 0.0,
-        "air": 45.5
+        "air": 79.2
       },
-      "score": 35.2
+      "score": 42.0
     },
     {
       "id": "koeln",
@@ -162,18 +141,39 @@
       "lat": 50.9375,
       "lng": 6.9603,
       "metrics": {
-        "weather": 0.78,
+        "weather": 0.8,
         "pois": 1265,
         "transit": 400,
-        "air": null
+        "air": 40
       },
       "normalized": {
-        "weather": 40.0,
+        "weather": 41.0,
         "pois": 52.0,
-        "transit": 38.4,
-        "air": 0
+        "transit": 38.0,
+        "air": 12.5
       },
-      "score": 35.2
+      "score": 37.9
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburg",
+      "state": "Hamburg",
+      "population": 1902000,
+      "lat": 53.5511,
+      "lng": 9.9937,
+      "metrics": {
+        "weather": 0.77,
+        "pois": null,
+        "transit": null,
+        "air": 19
+      },
+      "normalized": {
+        "weather": 39.5,
+        "pois": 0,
+        "transit": 0,
+        "air": 100.0
+      },
+      "score": 29.9
     },
     {
       "id": "dortmund",
@@ -183,18 +183,18 @@
       "lat": 51.5136,
       "lng": 7.4653,
       "metrics": {
-        "weather": 0.49,
+        "weather": 0.47,
         "pois": 355,
         "transit": 383,
-        "air": 48
+        "air": 39
       },
       "normalized": {
-        "weather": 25.1,
+        "weather": 24.1,
         "pois": 1.2,
-        "transit": 34.9,
-        "air": 18.2
+        "transit": 34.5,
+        "air": 16.7
       },
-      "score": 19.0
+      "score": 18.4
     },
     {
       "id": "essen",
@@ -204,18 +204,18 @@
       "lat": 51.4556,
       "lng": 7.0116,
       "metrics": {
-        "weather": 0.49,
+        "weather": 0.47,
         "pois": 334,
         "transit": 397,
-        "air": null
+        "air": 43
       },
       "normalized": {
-        "weather": 25.1,
+        "weather": 24.1,
         "pois": 0.0,
-        "transit": 37.8,
-        "air": 0
+        "transit": 37.4,
+        "air": 0.0
       },
-      "score": 15.7
+      "score": 15.4
     }
   ]
 }
