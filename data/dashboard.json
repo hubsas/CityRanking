@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:29:20.916092+00:00",
+  "updated": "2027-01-02T11:20:00.765427+00:00",
   "weights": {
     "weather": 0.25,
     "pois": 0.3,
@@ -15,18 +15,18 @@
       "lat": 52.52,
       "lng": 13.405,
       "metrics": {
-        "weather": 0.89,
+        "weather": 1.12,
         "pois": 2121,
         "transit": 634,
-        "air": 19
+        "air": null
       },
       "normalized": {
-        "weather": 86.7,
+        "weather": 100.0,
         "pois": 100.0,
         "transit": 86.1,
-        "air": 77.8
+        "air": 0
       },
-      "score": 88.8
+      "score": 76.5
     },
     {
       "id": "leipzig",
@@ -36,18 +36,18 @@
       "lat": 51.3397,
       "lng": 12.3731,
       "metrics": {
-        "weather": 1.0,
+        "weather": 0.94,
         "pois": 705,
         "transit": 496,
-        "air": 18
+        "air": 16
       },
       "normalized": {
-        "weather": 100.0,
+        "weather": 80.9,
         "pois": 20.8,
         "transit": 57.6,
-        "air": 88.9
+        "air": 100.0
       },
-      "score": 63.4
+      "score": 60.9
     },
     {
       "id": "koeln",
@@ -57,18 +57,18 @@
       "lat": 50.9375,
       "lng": 6.9603,
       "metrics": {
-        "weather": 0.94,
-        "pois": 1267,
+        "weather": 1.0,
+        "pois": 1268,
         "transit": 390,
-        "air": 20
+        "air": 22
       },
       "normalized": {
-        "weather": 92.8,
-        "pois": 52.2,
+        "weather": 87.2,
+        "pois": 52.3,
         "transit": 35.6,
-        "air": 66.7
+        "air": 33.3
       },
-      "score": 61.1
+      "score": 53.0
     },
     {
       "id": "frankfurt",
@@ -78,18 +78,39 @@
       "lat": 50.1109,
       "lng": 8.6821,
       "metrics": {
-        "weather": 0.29,
-        "pois": 1505,
+        "weather": 0.35,
+        "pois": 1506,
         "transit": 615,
-        "air": 21
+        "air": null
       },
       "normalized": {
-        "weather": 14.5,
-        "pois": 65.5,
+        "weather": 18.1,
+        "pois": 65.6,
         "transit": 82.2,
-        "air": 55.6
+        "air": 0
       },
-      "score": 54.9
+      "score": 44.8
+    },
+    {
+      "id": "duesseldorf",
+      "name": "Düsseldorf",
+      "state": "Nordrhein-Westfalen",
+      "population": 631000,
+      "lat": 51.2277,
+      "lng": 6.7735,
+      "metrics": {
+        "weather": 0.23,
+        "pois": 1036,
+        "transit": 701,
+        "air": 22
+      },
+      "normalized": {
+        "weather": 5.3,
+        "pois": 39.3,
+        "transit": 100.0,
+        "air": 33.3
+      },
+      "score": 44.8
     },
     {
       "id": "muenchen",
@@ -102,36 +123,15 @@
         "weather": 0.84,
         "pois": 1898,
         "transit": 218,
-        "air": null
+        "air": 25
       },
       "normalized": {
-        "weather": 80.7,
+        "weather": 70.2,
         "pois": 87.5,
         "transit": 0.0,
-        "air": 0
-      },
-      "score": 46.4
-    },
-    {
-      "id": "duesseldorf",
-      "name": "Düsseldorf",
-      "state": "Nordrhein-Westfalen",
-      "population": 631000,
-      "lat": 51.2277,
-      "lng": 6.7735,
-      "metrics": {
-        "weather": 0.21,
-        "pois": 1036,
-        "transit": 701,
-        "air": 26
-      },
-      "normalized": {
-        "weather": 4.8,
-        "pois": 39.3,
-        "transit": 100.0,
         "air": 0.0
       },
-      "score": 38.0
+      "score": 43.8
     },
     {
       "id": "hamburg",
@@ -141,18 +141,18 @@
       "lat": 53.5511,
       "lng": 9.9937,
       "metrics": {
-        "weather": 0.33,
+        "weather": 0.34,
         "pois": 1496,
         "transit": 412,
         "air": null
       },
       "normalized": {
-        "weather": 19.3,
+        "weather": 17.0,
         "pois": 65.0,
         "transit": 40.2,
         "air": 0
       },
-      "score": 34.4
+      "score": 33.8
     },
     {
       "id": "stuttgart",
@@ -162,39 +162,18 @@
       "lat": 48.7758,
       "lng": 9.1829,
       "metrics": {
-        "weather": 0.62,
+        "weather": 0.84,
         "pois": 726,
         "transit": 388,
         "air": null
       },
       "normalized": {
-        "weather": 54.2,
+        "weather": 70.2,
         "pois": 21.9,
         "transit": 35.2,
         "air": 0
       },
-      "score": 28.9
-    },
-    {
-      "id": "dortmund",
-      "name": "Dortmund",
-      "state": "Nordrhein-Westfalen",
-      "population": 587000,
-      "lat": 51.5136,
-      "lng": 7.4653,
-      "metrics": {
-        "weather": 0.17,
-        "pois": 358,
-        "transit": 383,
-        "air": 17
-      },
-      "normalized": {
-        "weather": 0.0,
-        "pois": 1.3,
-        "transit": 34.2,
-        "air": 100.0
-      },
-      "score": 28.9
+      "score": 32.9
     },
     {
       "id": "essen",
@@ -204,18 +183,39 @@
       "lat": 51.4556,
       "lng": 7.0116,
       "metrics": {
-        "weather": 0.21,
+        "weather": 0.23,
         "pois": 334,
         "transit": 396,
         "air": null
       },
       "normalized": {
-        "weather": 4.8,
+        "weather": 5.3,
         "pois": 0.0,
         "transit": 36.9,
         "air": 0
       },
-      "score": 10.4
+      "score": 10.5
+    },
+    {
+      "id": "dortmund",
+      "name": "Dortmund",
+      "state": "Nordrhein-Westfalen",
+      "population": 587000,
+      "lat": 51.5136,
+      "lng": 7.4653,
+      "metrics": {
+        "weather": 0.18,
+        "pois": 358,
+        "transit": 383,
+        "air": 25
+      },
+      "normalized": {
+        "weather": 0.0,
+        "pois": 1.3,
+        "transit": 34.2,
+        "air": 0.0
+      },
+      "score": 8.9
     }
   ]
 }
